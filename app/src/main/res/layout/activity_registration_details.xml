@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/detailsNameText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Name will appear here"
+        android:textSize="22sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/detailsEmailText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email will appear here"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/shareButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share Name" />
+
+</LinearLayout>
